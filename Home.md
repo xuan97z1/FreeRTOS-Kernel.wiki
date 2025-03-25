@@ -38,3 +38,8 @@ This wiki uses the following abbreviations.
 | SC | [RX Smart Configurator](https://www.renesas.com/us/en/software-tool/rx-smart-configurator) |
 | iot-reference-rx | FreeRTOS (with IoT libraries) |
 | This product | FreeRTOS (kernel only) |
+  
+# FreeRTOS Related External Links(aws.com)
+1. [What is FreeRTOS](https://www.freertos.org/Why-FreeRTOS/What-is-FreeRTOS)
+1. [Getting Started with FreeRTOS](https://docs.aws.amazon.com/freertos/latest/userguide/freertos-getting-started.html)
+1. [FreeRTOS kernel fundamentals](https://docs.aws.amazon.com/freertos/latest/userguide/dev-guide-freertos-kernel.html)
