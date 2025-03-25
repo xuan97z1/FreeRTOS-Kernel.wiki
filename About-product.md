@@ -1,7 +1,7 @@
 # Renesas/FreeRTOS-Kernel wiki
 
 * Return to [[Home]] / [[ホーム]] に戻る
-* The Japanese page is here: [[製品の使用方法]]
+* The Japanese page is here: [[Kernelの技術説明]]
 
 **Now under construction.**
 
