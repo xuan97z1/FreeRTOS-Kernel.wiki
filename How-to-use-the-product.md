@@ -6,10 +6,16 @@
 # Introduction
 * This section shows how to develop **FreeRTOS (Kernel only)** projects for RX family devices in e² studio.  
 * e² studio is an Eclipse-based integrated development environment (IDE) for Renesas MCUs.  
-FreeRTOS (Kernel only) projects can be created using e² studio's “Create New Project” feature.  
+FreeRTOS (Kernel only) projects can be created using e² studio's “Create New Project” <sup>(referred as ProjectGeneration (**PG**) henceforth)</sup> feature.  
 
 Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-studio) to download the latest e² studio.  
-
+  
+## Confirmed Operation Environment
+| Item                               | Contents                                |
+|------------------------------------|-----------------------------------------|
+| Integrated development environment | e2 studio 2025-01                       |
+| C compiler                         | CC-RX V2.07.00 <br> GCC-RX 4.8.4        |
+  
 # Create FreeRTOS (Kernel only) project in e² studio
 1. Launch e² studio from the start menu and specify the workspace location  
 ![image](https://github.com/user-attachments/assets/5bc1a2c0-280d-45b6-a021-5b0166cb7d42)  
@@ -69,9 +75,10 @@ You can find detailed explanations on various API functions by accessing the [Fr
   * How to create a new task.
 
 <details open>  
-<summary><i><b>To configure FreeRTOS Kernel configuration.</b></i></summary>
+<summary><i><b>To configure FreeRTOS Kernel configuration.</b></i></summary>  
+
 1. In the PG project workspace, open the scfg file to start SC.  
-![image](https://github.com/user-attachments/assets/43332e50-d5de-4fdf-a4b5-e994db35f007)  
+![image](https://github.com/user-attachments/assets/5959e5e5-c6e2-4157-9295-8de6811365c9)  
 
 2. In the Components tab, select "FreeRTOS_Kernel" component.  
 ![image](https://github.com/user-attachments/assets/ec67819c-265e-455d-ba7d-ada64815dce3)  
@@ -89,9 +96,10 @@ Then, change its value from `4` → `5`.
 </details>
 
 <details open>  
-<summary><i><b>To create a new task.</b></i></summary>
+<summary><i><b>To create a new task.</b></i></summary>  
+
 1. In the PG project workspace, open the scfg file to start SC.  
-![image](https://github.com/user-attachments/assets/43332e50-d5de-4fdf-a4b5-e994db35f007)  
+![image](https://github.com/user-attachments/assets/5959e5e5-c6e2-4157-9295-8de6811365c9)  
 
 2. In the Components tab, select "FreeRTOS_Object" component.  
 ![image](https://github.com/user-attachments/assets/93b9b49c-59e6-4219-8938-a9379d9422c6)  
