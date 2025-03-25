@@ -15,13 +15,13 @@ The "FreeRTOS (Kernel only)" software package is designed to run on [Renesas](ht
   
 Although Renesas also supports FreeRTOS for [RA](https://www.renesas.com/us/en/products/microcontrollers-microprocessors/ra-cortex-m-mcus) family, it is delivered as part of the [Flexible Software Package (FSP)](https://www.renesas.com/us/en/software-tool/flexible-software-package-fsp) and will not be covered in this Wiki.  
   
-### Contents list
+### Table of contents
 
-1. [[About product]]
-1. [[How to use product]]
-1. [[Technical notes of kernel]]
+1. [[About the product]]
+1. [[How to use the product]]
+1. [[Technical Notes of FreeRTOS-Kernel]]
 1. [[FAQ]]
-1. [[Troubleshootings]]
+1. [[Troubleshooting]]
 
 ### Abbreviations
 
