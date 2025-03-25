@@ -19,7 +19,7 @@ Although Renesas also supports FreeRTOS for [RA](https://www.renesas.com/us/en/p
 
 1. [[About the product]]
 1. [[How to use the product]]
-1. [[Technical Notes of FreeRTOS-Kernel]]
+1. [[Technical Notes of FreeRTOS Kernel]]
 1. [[FAQ]]
 1. [[Troubleshooting]]
 
