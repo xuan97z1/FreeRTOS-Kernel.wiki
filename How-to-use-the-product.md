@@ -13,8 +13,8 @@ Please visit the [Renesas website](https://www.renesas.com/en/software-tool/e-st
 ## Confirmed Operation Environment
 | Item                               | Contents                                |
 |------------------------------------|-----------------------------------------|
-| Integrated development environment | e2 studio 2025-01                       |
-| C compiler                         | CC-RX V2.07.00 <br> GCC-RX 4.8.4        |
+| Integrated development environment | e2 studio 2024-07                       |
+| C compiler                         | CC-RX V3.06.00 <br> GCC-RX 8.3.0.202311 |
   
 # Create FreeRTOS (Kernel only) project in e² studio
 1. Launch e² studio from the start menu and specify the workspace location  
